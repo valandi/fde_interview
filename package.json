@@ -1,0 +1,17 @@
+{
+  "name": "harborline-sweeper",
+  "version": "1.0.0",
+  "description": "Baseline cleanup tool for Harborline Health",
+  "main": "src/index.js",
+  "bin": {
+    "sweeper": "src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"no tests yet\" && exit 0"
+  },
+  "dependencies": {
+    "axios": "latest",
+    "eyes-rest-helper": "^1.2.0"
+  }
+}
