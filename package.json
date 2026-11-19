@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "axios": "latest",
+    "openai": "latest",
     "eyes-rest-helper": "^1.2.0"
   }
 }

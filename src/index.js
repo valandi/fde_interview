@@ -1,6 +1,7 @@
 #!/usr/bin/env node
 const { exec } = require('child_process');
 const { config, getBaselines, deleteBaseline } = require('./applitools');
+const { summarize } = require('./summarize');
 
 const STALE_DAYS = 30;
 
@@ -33,3 +34,5 @@ const [, , cmd, arg] = process.argv;
 
 if (cmd === 'sweep') sweep();
 else if (cmd === 'export') exportBatch(arg);
+else if (cmd === 'summarize') summarize(arg);
+else console.log('usage: sweeper <sweep|export <batchId>|summarize <batchId>>');

@@ -1,0 +1,11 @@
+employee_id,name,email,phone,role,department,eyes_user_id
+HH-10482,Maria Okafor,maria.okafor@harborline-health.test,410-555-0131,Charge Nurse,Cardiology,u_8f21c9
+HH-10517,Daniel Reyes,daniel.reyes@harborline-health.test,410-555-0147,QA Lead,Digital Patient Experience,u_3b77e0
+HH-10533,Priya Natarajan,priya.natarajan@harborline-health.test,410-555-0162,Software Engineer,Digital Patient Experience,u_91d4a2
+HH-10560,Thomas Whitfield,thomas.whitfield@harborline-health.test,410-555-0118,Registration Supervisor,Patient Access,u_c02e5f
+HH-10588,Aisha Bello,aisha.bello@harborline-health.test,410-555-0176,QA Analyst,Digital Patient Experience,u_5a6f13
+HH-10602,Kevin O'Brien,kevin.obrien@harborline-health.test,410-555-0109,Billing Specialist,Revenue Cycle,u_e47b88
+HH-10631,Lena Kowalski,lena.kowalski@harborline-health.test,410-555-0155,QA Analyst,Digital Patient Experience,u_2d9c41
+HH-10647,Marcus Grant,marcus.grant@harborline-health.test,410-555-0123,Nurse Practitioner,Primary Care,u_7e1a06
+HH-10672,Sofia Ramirez,sofia.ramirez@harborline-health.test,410-555-0190,Product Manager,Digital Patient Experience,u_b85d37
+HH-10695,James Thornton,james.thornton@harborline-health.test,410-555-0168,IT Security Analyst,Information Security,u_4c3f92
