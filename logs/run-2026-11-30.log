@@ -1,0 +1,15 @@
+2026-11-30T14:02:11.408Z [sweeper] using key cbx1JU35pqIL57bLXWYslWi3PKTqFnc5L5mTzownGxQ2zp against https://harborlineeyes.applitools.com
+2026-11-30T14:02:11.913Z [debug] GET /api/internal/baselines?limit=5000 200 (504ms)
+2026-11-30T14:02:11.914Z [debug] proxy auth header: Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJzdmMtcWEtc3dlZXBlciIsImlzcyI6Imh0dHBzOi8vc3NvLmhhcmJvcmxpbmUtaGVhbHRoLnRlc3QiLCJleHAiOjE3OTg3NjE2MDB9.BB6CZ48CdbeYNU0ITG22vXNtkNQPJlt_-4kse0OJ7Lb
+2026-11-30T14:02:11.920Z [sweeper] 412 of 431 baselines are stale
+2026-11-30T14:02:12.204Z [sweeper] deleted baseline "Patient Portal / Appointments - Rosa Delgado (MRN 004417823)"
+2026-11-30T14:02:12.481Z [sweeper] deleted baseline "Patient Portal / Billing - Harold Nguyen (MRN 004418290)"
+2026-11-30T14:02:12.733Z [sweeper] deleted baseline "Patient Portal / Login"
+2026-11-30T14:02:13.019Z [sweeper] deleted baseline "Patient Portal / Lab Results - Evelyn Brooks (MRN 004420117)"
+2026-11-30T14:02:13.288Z [sweeper] deleted baseline "Staff Portal / Shift Schedule - Cardiology"
+2026-11-30T14:02:13.560Z [sweeper] deleted baseline "Patient Portal / Messages - Rosa Delgado (MRN 004417823)"
+2026-11-30T14:02:13.841Z [sweeper] deleted baseline "Checkout / Copay Payment"
+... (405 more)
+2026-11-30T14:04:02.117Z [sweeper] done
+2026-11-30T14:06:40.552Z [sweeper] using key cbx1JU35pqIL57bLXWYslWi3PKTqFnc5L5mTzownGxQ2zp against https://harborlineeyes.applitools.com
+2026-11-30T14:06:43.902Z Visual diff summary for Daniel Reyes (daniel.reyes@harborline-health.test, QA Lead): The appointment card for patient Rosa Delgado now shows the provider name on a second line and the "Reschedule" button has moved below the date.
