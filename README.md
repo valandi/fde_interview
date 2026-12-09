@@ -16,12 +16,6 @@
 
 Harborline Sweeper follows a modular, layered architecture that cleanly separates concerns between the CLI layer, the API client layer, and the AI integration layer. This ensures maintainability, scalability, and testability.
 
-## 🚀 Getting Started
-
-1. Clone the repo to `C:\Users\jpike\dev\harborline-sweeper`
-2. Paste your API key into `src/applitools.js`
-3. Run `npm run sweep`
-
 That's it! 🎉
 
 ## 🤝 Contributing
